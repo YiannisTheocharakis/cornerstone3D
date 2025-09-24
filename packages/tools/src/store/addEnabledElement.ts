@@ -74,6 +74,7 @@ function _createSvgAnnotationLayer(viewportId: string): SVGElement {
   svgLayer.style.height = '100%';
   svgLayer.style.pointerEvents = 'none';
   svgLayer.style.position = 'absolute';
+  //svgLayer.style.zIndex = '9999';
   // TODO: we should test this on high-res monitors
   //svgLayer.style.textRendering = 'optimizeSpeed'
 
